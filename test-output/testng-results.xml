@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-01T05:25:11 PST" name="Suite" finished-at="2025-12-01T05:26:23 PST" duration-ms="71898">
+    <groups>
+    </groups>
+    <test started-at="2025-12-01T05:25:11 PST" name="Test" finished-at="2025-12-01T05:26:23 PST" duration-ms="71898">
+      <class name="escrowProject.FlipkartTestCase01">
+        <test-method signature="addToCartPage()[pri:0, instance:escrowProject.FlipkartTestCase01@71d44a3]" started-at="2025-12-01T05:25:11 PST" name="addToCartPage" finished-at="2025-12-01T05:25:45 PST" duration-ms="33946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addToCartPage -->
+      </class> <!-- escrowProject.FlipkartTestCase01 -->
+      <class name="escrowProject.FlipkartTestCase02">
+        <test-method signature="verification()[pri:0, instance:escrowProject.FlipkartTestCase02@78691363]" started-at="2025-12-01T05:25:45 PST" name="verification" finished-at="2025-12-01T05:26:23 PST" duration-ms="37849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verification -->
+      </class> <!-- escrowProject.FlipkartTestCase02 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
